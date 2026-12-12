@@ -1,10 +1,10 @@
 # RaiUtils
 
-## 4.7.6
+## 4.7.7
 
-Coordinated 4.7.6 release; public behavior is aligned with the synchronized platform.
+RaiUtils 4.7.7 adds RaiException and WordCase utilities with unit tests, updates the project cache to version 2.3 targeting net10.0, and includes the raiguard.analyzer 4.6.7 reference.
 
-Latest release notes: [RaiUtils 4.7.6 release notes](https://github.com/Burkhardt/RAIkeep/blob/main/doc/releases/v4.x/RaiUtils_RELEASE_NOTES_4.x.md#476).
+Latest release notes: [RaiUtils 4.7.7 release notes](https://github.com/Burkhardt/RAIkeep/blob/main/doc/releases/v4.x/RaiUtils_RELEASE_NOTES_4.x.md#477).
 
 ## Previous Versions
 
@@ -15,13 +15,13 @@ For release notes and changelogs of earlier releases, see the [RaiUtils 4.x Rele
 ### .NET CLI
 
 ```bash
-dotnet add package RaiUtils --version 4.7.6
+dotnet add package RaiUtils --version 4.7.7
 ```
 
 ### PackageReference
 
 ```xml
-<PackageReference Include="RaiUtils" Version="4.7.6" />
+<PackageReference Include="RaiUtils" Version="4.7.7" />
 ```
 
 RaiUtils provides shared exceptions, word-case and Unicode helpers, JSON conversion, search, email, parameters, and randomization. It was formerly named RaiUtilsCore.
