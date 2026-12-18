@@ -9,7 +9,7 @@
 				<Description>Shared RAIkeep exceptions, word-case and Unicode seam helpers, JSON conversion, search, email, parameters, and randomization.</Description>
 		<!--<PackageDescription>Random,
 		Email, ParameterDictionary</PackageDescription>-->
-		<TargetFramework>net10.0</TargetFramework>
+		<TargetFramework>net11.0</TargetFramework>
 		<NoWarn>$(NoWarn);CS1591</NoWarn>
 		<GenerateDocumentationFile>true</GenerateDocumentationFile>
 				<PackageTags>word case, unicode, text seams, email, parameter dictionary, random, core</PackageTags>
