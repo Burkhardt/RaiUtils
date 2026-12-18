@@ -1,4 +1,4 @@
-version=2.3
+version=2.4
 
 # This file caches language service data to improve the performance of C# Dev Kit.
 # It is not intended for manual editing. It can safely be deleted and will be
@@ -18,19 +18,20 @@ AssemblyName=RaiUtils
 BaseIntermediateOutputPath=obj/
 BaseOutputPath=bin/
 DebugSymbols=true
+EnableHotReloadInRuntimeConfigDevFile=true
 HotReloadBrowserToolsEnabled=false
-IntermediateOutputPath=obj/Debug/net10.0/
-MaxSupportedLangVersion=14.0
+IntermediateOutputPath=obj/Debug/net11.0/
+MaxSupportedLangVersion=15.0
 Optimize=false
 OutputType=Library
 ProjectAssetsFile=<PATH>obj/project.assets.json
 RootNamespace=RaiUtils
-TargetFramework=net10.0
+TargetFramework=net11.0
 TargetFrameworkIdentifier=.NETCoreApp
-TargetFrameworkVersion=v10.0
-TargetPath=<PATH>bin/Debug/net10.0/RaiUtils.dll
-TargetRefPath=<PATH>obj/Debug/net10.0/ref/RaiUtils.dll
-TemporaryDependencyNodeTargetIdentifier=net10.0
+TargetFrameworkVersion=v11.0
+TargetPath=<PATH>bin/Debug/net11.0/RaiUtils.dll
+TargetRefPath=<PATH>obj/Debug/net11.0/ref/RaiUtils.dll
+TemporaryDependencyNodeTargetIdentifier=net11.0
 
 [commandLineArguments]
 /noconfig
@@ -40,22 +41,22 @@ TemporaryDependencyNodeTargetIdentifier=net10.0
 /fullpaths
 /nostdlib+
 /errorreport:prompt
-/warn:10
-/doc:obj/Debug/net10.0/RaiUtils.xml
-/define:TRACE;DEBUG;NET;NET10_0;NETCOREAPP;NET5_0_OR_GREATER;NET6_0_OR_GREATER;NET7_0_OR_GREATER;NET8_0_OR_GREATER;NET9_0_OR_GREATER;NET10_0_OR_GREATER;NETCOREAPP1_0_OR_GREATER;NETCOREAPP1_1_OR_GREATER;NETCOREAPP2_0_OR_GREATER;NETCOREAPP2_1_OR_GREATER;NETCOREAPP2_2_OR_GREATER;NETCOREAPP3_0_OR_GREATER;NETCOREAPP3_1_OR_GREATER
+/warn:11
+/doc:obj/Debug/net11.0/RaiUtils.xml
+/define:TRACE;DEBUG;NET;NET11_0;NETCOREAPP;NET5_0_OR_GREATER;NET6_0_OR_GREATER;NET7_0_OR_GREATER;NET8_0_OR_GREATER;NET9_0_OR_GREATER;NET10_0_OR_GREATER;NET11_0_OR_GREATER;NETCOREAPP1_0_OR_GREATER;NETCOREAPP1_1_OR_GREATER;NETCOREAPP2_0_OR_GREATER;NETCOREAPP2_1_OR_GREATER;NETCOREAPP2_2_OR_GREATER;NETCOREAPP3_0_OR_GREATER;NETCOREAPP3_1_OR_GREATER
 /highentropyva+
 /features:"InterceptorsNamespaces=;Microsoft.Extensions.Validation.Generated"
 /debug+
 /debug:portable
 /filealign:512
 /optimize-
-/out:obj/Debug/net10.0/RaiUtils.dll
-/refout:obj/Debug/net10.0/refint/RaiUtils.dll
+/out:obj/Debug/net11.0/RaiUtils.dll
+/refout:obj/Debug/net11.0/refint/RaiUtils.dll
 /target:library
 /warnaserror-
 /utf8output
 /deterministic+
-/langversion:14.0
+/langversion:15.0
 /warnaserror+:NU1605,SYSLIB0011
 
 [sourceFiles]
@@ -70,6 +71,18 @@ WordCase.cs
 [frameworkPacks]
 Microsoft.NETCore.App.Ref
 
+[frameworkAnalyzerReferences]
+interceptorsNamespaces=Microsoft.Extensions.Validation.Generated
+frameworkPacks=Microsoft.NETCore.App.Ref
+Microsoft.NETCore.App.Ref/Microsoft.Extensions.Logging.Generators.dll
+Microsoft.NETCore.App.Ref/Microsoft.Extensions.Options.SourceGeneration.dll
+Microsoft.NETCore.App.Ref/Microsoft.Interop.ComInterfaceGenerator.dll
+Microsoft.NETCore.App.Ref/Microsoft.Interop.JavaScript.JSImportGenerator.dll
+Microsoft.NETCore.App.Ref/Microsoft.Interop.LibraryImportGenerator.dll
+Microsoft.NETCore.App.Ref/Microsoft.Interop.SourceGeneration.dll
+Microsoft.NETCore.App.Ref/System.Text.Json.SourceGeneration.dll
+Microsoft.NETCore.App.Ref/System.Text.RegularExpressions.Generator.dll
+
 [metadataReferences]
 <NUGET>/newtonsoft.json/13.0.4/lib/net6.0/Newtonsoft.Json.dll
 
@@ -83,7 +96,7 @@ Microsoft.NETCore.App.Ref
 Microsoft.NET.Sdk/analyzers
 
 [analyzerConfigFiles]
-obj/Debug/net10.0/RaiUtils.GeneratedMSBuildEditorConfig.editorconfig
+obj/Debug/net11.0/RaiUtils.GeneratedMSBuildEditorConfig.editorconfig
 
 [projectReferences]
 
